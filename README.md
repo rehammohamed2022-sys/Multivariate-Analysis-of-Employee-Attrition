@@ -155,9 +155,7 @@ Keywords
 Statistics, Multivariate Analysis, Employee Attrition, Human Resource Analytics, Machine Learning, Flexible Discriminant Analysis, Decision Trees, Cluster Analysis, K-Means, K-Medoids, Hierarchical Clustering, Predictive Analytics, Data Science, R Programming
 
 
-Author
 
-Reham Mohamed
 
 B.Sc. Statistics
 
